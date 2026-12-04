@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "kind": "launchwright-answer",
+  "app": "lw-bridge-test",
+  "question": "Q8",
+  "asked": "2026-12-04T18:29:17.195Z",
+  "choice": "teal",
+  "answeredAt": "2026-12-04T18:31:59.396Z",
+  "nonce": "67e0308a-2b7e-4f85-a11a-81c084df613c",
+  "client": "companion-sim/0.1"
+}
