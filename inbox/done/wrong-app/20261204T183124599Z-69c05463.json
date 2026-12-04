@@ -7,5 +7,10 @@
   "choice": "teal",
   "answeredAt": "2026-12-04T18:31:24.599Z",
   "nonce": "69c05463-1ca9-4069-b625-e0e9f9bf1de3",
-  "client": "companion-sim/0.1"
+  "client": "companion-sim/0.1",
+  "result": {
+    "outcome": "wrong-app",
+    "detail": "answer is for some-other-app, this repo is lw-bridge-test",
+    "at": "2026-12-04T18:31:36.161Z"
+  }
 }

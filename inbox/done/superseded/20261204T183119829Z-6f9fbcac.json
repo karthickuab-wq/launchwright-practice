@@ -7,5 +7,10 @@
   "choice": "email",
   "answeredAt": "2026-12-04T18:31:19.829Z",
   "nonce": "6f9fbcac-098b-4301-aaec-616dc786a488",
-  "client": "companion-sim/0.1"
+  "client": "companion-sim/0.1",
+  "result": {
+    "outcome": "superseded",
+    "detail": "a later answer to the same question came in the same batch",
+    "at": "2026-12-04T18:31:36.120Z"
+  }
 }

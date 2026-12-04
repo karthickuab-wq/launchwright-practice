@@ -7,5 +7,10 @@
   "choice": "send",
   "answeredAt": "2026-12-04T18:31:28.179Z",
   "nonce": "d169c994-b571-471c-84a3-0ef84f128206",
-  "client": "companion-sim/0.1"
+  "client": "companion-sim/0.1",
+  "result": {
+    "outcome": "needs-confirm",
+    "detail": "Send it: a step that needs the user's yes in Claude, so it is shown there, not applied",
+    "at": "2026-12-04T18:31:36.201Z"
+  }
 }

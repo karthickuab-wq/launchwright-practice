@@ -6,7 +6,7 @@
   "doBy": "2026-12-10",
   "needed": null,
   "holding": null,
-  "state": "open",
-  "answered": null,
-  "note": null
+  "state": "answered",
+  "answered": "2026-12-04T18:31:36.197Z",
+  "note": "Coral (answered in the companion app, 2026-12-04T18:31:26.426Z)"
 }

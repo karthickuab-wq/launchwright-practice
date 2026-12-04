@@ -6,7 +6,7 @@
   "doBy": null,
   "needed": null,
   "holding": "P3.2 sign-in screen",
-  "state": "open",
-  "answered": null,
-  "note": null
+  "state": "answered",
+  "answered": "2026-12-04T18:31:36.156Z",
+  "note": "Apple and Google (answered in the companion app, 2026-12-04T18:31:22.812Z)"
 }

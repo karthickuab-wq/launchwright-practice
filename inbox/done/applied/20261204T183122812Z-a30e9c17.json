@@ -7,5 +7,10 @@
   "choice": "apple-google",
   "answeredAt": "2026-12-04T18:31:22.812Z",
   "nonce": "a30e9c17-94cb-498e-a3da-e61c5043644c",
-  "client": "companion-sim/0.1"
+  "client": "companion-sim/0.1",
+  "result": {
+    "outcome": "applied",
+    "detail": "Apple and Google (answered in the companion app, 2026-12-04T18:31:22.812Z)",
+    "at": "2026-12-04T18:31:36.161Z"
+  }
 }

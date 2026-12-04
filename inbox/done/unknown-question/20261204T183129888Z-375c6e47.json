@@ -7,5 +7,10 @@
   "choice": "yes",
   "answeredAt": "2026-12-04T18:31:29.888Z",
   "nonce": "375c6e47-054b-4d72-9b04-5f99c59f7b9d",
-  "client": "companion-sim/0.1"
+  "client": "companion-sim/0.1",
+  "result": {
+    "outcome": "unknown-question",
+    "detail": "no question Q9",
+    "at": "2026-12-04T18:31:36.201Z"
+  }
 }
