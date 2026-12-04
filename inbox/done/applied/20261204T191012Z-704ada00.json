@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "kind": "launchwright-answer",
+  "app": "lw-bridge-test",
+  "question": "Q8",
+  "asked": "2026-12-04T18:46:39.013Z",
+  "choice": "coral",
+  "answeredAt": "2026-12-04T19:10:12.000Z",
+  "nonce": "704ada004482",
+  "client": "claude-page/room (relayed by the main chat)",
+  "result": {
+    "outcome": "applied",
+    "detail": "Coral (answered in the companion app, 2026-12-04T19:10:12.000Z)",
+    "at": "2026-12-04T19:10:47.939Z"
+  }
+}
