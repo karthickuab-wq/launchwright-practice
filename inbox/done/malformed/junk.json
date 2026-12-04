@@ -1,0 +1,8 @@
+{
+  "hello": "not an answer",
+  "result": {
+    "outcome": "malformed",
+    "detail": "not a v1 answer",
+    "at": "2026-12-04T18:32:13.477Z"
+  }
+}

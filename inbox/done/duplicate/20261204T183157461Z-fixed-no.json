@@ -7,5 +7,10 @@
   "choice": "coral",
   "answeredAt": "2026-12-04T18:31:57.461Z",
   "nonce": "fixed-nonce-q8-coral-0001",
-  "client": "companion-sim/0.1"
+  "client": "companion-sim/0.1",
+  "result": {
+    "outcome": "duplicate",
+    "detail": "same answer already filed (nonce)",
+    "at": "2026-12-04T18:32:13.476Z"
+  }
 }

@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "kind": "launchwright-answer",
+  "app": "lw-bridge-test",
+  "question": "Q7",
+  "asked": null,
+  "choice": "email",
+  "answeredAt": "2026-12-04T18:32:02.383Z",
+  "nonce": "ba846ef3-4462-4a8c-8003-a849bcadaed6",
+  "client": "companion-sim/0.1",
+  "result": {
+    "outcome": "already-answered",
+    "detail": "answered 2026-12-04T18:31:36.156Z: Apple and Google (answered in the companion app, 2026-12-04T18:31:22.812Z)",
+    "at": "2026-12-04T18:32:13.477Z"
+  }
+}

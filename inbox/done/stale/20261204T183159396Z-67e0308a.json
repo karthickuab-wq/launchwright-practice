@@ -7,5 +7,10 @@
   "choice": "teal",
   "answeredAt": "2026-12-04T18:31:59.396Z",
   "nonce": "67e0308a-2b7e-4f85-a11a-81c084df613c",
-  "client": "companion-sim/0.1"
+  "client": "companion-sim/0.1",
+  "result": {
+    "outcome": "stale",
+    "detail": "answer was to the question asked 2026-12-04T18:29:17.195Z; it was asked again 2026-12-04T18:31:42.981Z",
+    "at": "2026-12-04T18:32:13.477Z"
+  }
 }
