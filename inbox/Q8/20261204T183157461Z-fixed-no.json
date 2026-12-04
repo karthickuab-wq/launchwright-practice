@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "kind": "launchwright-answer",
+  "app": "lw-bridge-test",
+  "question": "Q8",
+  "asked": "2026-12-04T18:31:42.981Z",
+  "choice": "coral",
+  "answeredAt": "2026-12-04T18:31:57.461Z",
+  "nonce": "fixed-nonce-q8-coral-0001",
+  "client": "companion-sim/0.1"
+}
