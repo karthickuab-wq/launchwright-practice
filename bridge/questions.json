@@ -1,0 +1,6 @@
+{
+  "_note": "Extra fields the kit's ask command would record for the companion app (proposed --options and --risk). Test data.",
+  "Q7": { "risk": "decision", "options": [ { "id": "apple-google", "label": "Apple and Google" }, { "id": "email", "label": "Email link" }, { "id": "none", "label": "No sign-in in version 1" } ] },
+  "Q8": { "risk": "decision", "options": [ { "id": "teal", "label": "Teal" }, { "id": "coral", "label": "Coral" } ] },
+  "S2": { "risk": "approve", "options": [ { "id": "send", "label": "Send it" }, { "id": "wait", "label": "Not yet" } ] }
+}
