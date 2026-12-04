@@ -1,12 +1,12 @@
 {
   "id": "Q8",
   "level": "do-by",
-  "text": "Pick the app's accent colour (asked again after the mockup changed)",
-  "since": "2026-12-04T18:31:42.981Z",
+  "text": "Pick the app's accent colour (live wake test from a Claude page)",
+  "since": "2026-12-04T18:46:39.013Z",
   "doBy": "2026-12-11",
   "needed": null,
   "holding": null,
-  "state": "answered",
-  "answered": "2026-12-04T18:34:30.339Z",
-  "note": "Teal (answered in the companion app, 2026-12-04T18:32:48.683Z)"
+  "state": "open",
+  "answered": null,
+  "note": null
 }
