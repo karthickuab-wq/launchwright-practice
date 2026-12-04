@@ -6,7 +6,7 @@
   "doBy": "2026-12-11",
   "needed": null,
   "holding": null,
-  "state": "open",
-  "answered": null,
-  "note": null
+  "state": "answered",
+  "answered": "2026-12-04T19:16:17.128Z",
+  "note": "Blue, his own words in a comment sent to Claude on the answer page (2026-12-04T19:16:03Z); not one of the offered options"
 }
