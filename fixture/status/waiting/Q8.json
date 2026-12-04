@@ -1,12 +1,12 @@
 {
   "id": "Q8",
   "level": "do-by",
-  "text": "Pick the app's accent colour (live wake test from a Claude page)",
-  "since": "2026-12-04T18:46:39.013Z",
+  "text": "Pick the app's accent colour (comment wake test)",
+  "since": "2026-12-04T19:11:02.751Z",
   "doBy": "2026-12-11",
   "needed": null,
   "holding": null,
-  "state": "answered",
-  "answered": "2026-12-04T19:10:47.928Z",
-  "note": "Coral (answered in the companion app, 2026-12-04T19:10:12.000Z)"
+  "state": "open",
+  "answered": null,
+  "note": null
 }
