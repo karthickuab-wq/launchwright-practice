@@ -1,0 +1,12 @@
+{
+  "id": "S2",
+  "level": "blocking",
+  "text": "Send version 1.0 to the App Store?",
+  "since": "2026-12-04T18:29:17.239Z",
+  "doBy": null,
+  "needed": null,
+  "holding": "launch",
+  "state": "open",
+  "answered": null,
+  "note": null
+}

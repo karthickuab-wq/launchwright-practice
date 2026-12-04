@@ -1,0 +1,12 @@
+{
+  "id": "Q7",
+  "level": "blocking",
+  "text": "Which sign-in should the app offer first?",
+  "since": "2026-12-04T18:29:17.145Z",
+  "doBy": null,
+  "needed": null,
+  "holding": "P3.2 sign-in screen",
+  "state": "open",
+  "answered": null,
+  "note": null
+}
