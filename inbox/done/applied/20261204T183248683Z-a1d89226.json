@@ -7,5 +7,10 @@
   "choice": "teal",
   "answeredAt": "2026-12-04T18:32:48.683Z",
   "nonce": "a1d89226-74ca-4f82-a15b-6b4ecb8a65c6",
-  "client": "companion-sim/0.1"
+  "client": "companion-sim/0.1",
+  "result": {
+    "outcome": "applied",
+    "detail": "Teal (answered in the companion app, 2026-12-04T18:32:48.683Z)",
+    "at": "2026-12-04T18:34:30.347Z"
+  }
 }
